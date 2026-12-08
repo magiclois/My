@@ -10,6 +10,7 @@
 python hello.py          # Hello, world!
 python hello.py kqking   # Hello, kqking!
 python hello.py --shout  # HELLO, WORLD!
+python hello.py kqking --count 3 --shout  # 连续三行大写问候
 ```
 
 ## 测试
