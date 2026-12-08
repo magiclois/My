@@ -1,5 +1,7 @@
 # My
 
+[![tests](https://github.com/magiclois/My/actions/workflows/tests.yml/badge.svg)](https://github.com/magiclois/My/actions/workflows/tests.yml)
+
 一个最小可运行的示例项目，作为本仓库的初始提交。
 
 ## 运行
